@@ -1,4 +1,4 @@
-## Updated on 2026.12.15
+## Updated on 2026.12.22
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,106 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-19**|**StrandLift: Real-Time Hair Simulation with Sparse Neural Prediction and Contact Correction**|Mohamad Mohebifar et.al.|[2612.31944v1](http://arxiv.org/abs/2612.31944v1)|null|
+|**2026-12-19**|**Complementary Measurement Knowledge for Label-Efficient Cross-Hospital Adaptation of ECG Classifiers**|Pengyao Xu et.al.|[2612.31938v1](http://arxiv.org/abs/2612.31938v1)|null|
+|**2026-12-19**|**GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On**|Xiangyu Mu et.al.|[2612.31930v1](http://arxiv.org/abs/2612.31930v1)|null|
+|**2026-12-19**|**Does One Model Rule Them All? Energy vs. Quality in Image Generation Models**|Md. Masud Mazumder et.al.|[2612.31924v1](http://arxiv.org/abs/2612.31924v1)|null|
+|**2026-12-19**|**Spatial Heterogeneity That Matters: An Application-Oriented Benchmark for Mobile Traffic Modeling**|Shiyuan Zhang et.al.|[2612.31914v1](http://arxiv.org/abs/2612.31914v1)|null|
+|**2026-12-19**|**Quasiperiodic Magnetic Reconnection Causing Quasiperiodic Pulsations of Solar Flares**|Fanpeng Shi et.al.|[2612.31911v1](http://arxiv.org/abs/2612.31911v1)|null|
+|**2026-12-19**|**BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation**|Xiaoyan Fan et.al.|[2612.31909v1](http://arxiv.org/abs/2612.31909v1)|null|
+|**2026-12-19**|**DRDF-Det: A Mixture-of-Experts Architecture for Aerial Object Detection**|Boqian Wen et.al.|[2612.31905v1](http://arxiv.org/abs/2612.31905v1)|null|
+|**2026-12-19**|**Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities**|Justin Baird et.al.|[2612.31897v1](http://arxiv.org/abs/2612.31897v1)|null|
+|**2026-12-19**|**ClickGuard: Dynamic Detection of Click Manipulation Risks in WebXR Applications**|Yifan Xu et.al.|[2612.31892v1](http://arxiv.org/abs/2612.31892v1)|null|
+|**2026-12-19**|**Embodied Drone Tracking in the Wild: Benchmark and Baseline**|Jingyu Zhang et.al.|[2612.31889v1](http://arxiv.org/abs/2612.31889v1)|null|
+|**2026-12-19**|**Measuring the Edit, Not the Document: Instruction Leakage in the Evaluation of AI Text Editing**|Md Olid Hasan Bhuiyan et.al.|[2612.31887v1](http://arxiv.org/abs/2612.31887v1)|null|
+|**2026-12-19**|**Memory and Recall of Color Images Using Neural Networks-2 - On the Recall of Learned and Memorized Images with Missing Parts Using a Cue-Ball Model -**|Hiroshi Inazawa et.al.|[2612.31880v1](http://arxiv.org/abs/2612.31880v1)|null|
+|**2026-12-19**|**Tunable single-photon scattering and reflection nonreciprocity in topological giant atom-waveguide coupled systems**|Y. F. Zhu et.al.|[2612.31872v1](http://arxiv.org/abs/2612.31872v1)|null|
+|**2026-12-19**|**The Effect of Numerical Discretization on Dissipation Scales in Ideal Magnetohydrodynamic Turbulence Simulations**|Carolyn Wendeln et.al.|[2612.31861v1](http://arxiv.org/abs/2612.31861v1)|null|
+|**2026-12-19**|**Real-Space Visualization of Frustrated Electron Hopping in Tunable Molecular Kagome Lattices**|Wooin Yang et.al.|[2612.31853v1](http://arxiv.org/abs/2612.31853v1)|null|
+|**2026-12-19**|**UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation**|Kai Ye et.al.|[2612.31850v1](http://arxiv.org/abs/2612.31850v1)|null|
+|**2026-12-19**|**Hierarchical Gradient-Informed Reinforcement Learning for Scalable and Partially Observable Dynamic Resource Allocation**|Yanchen Zhu et.al.|[2612.31847v1](http://arxiv.org/abs/2612.31847v1)|null|
+|**2026-12-19**|**One-Step Generalization in Continuous Flows for Categorical Data**|Manan Agarwal et.al.|[2612.31842v1](http://arxiv.org/abs/2612.31842v1)|null|
+|**2026-12-19**|**Portix: Efficient LLM Inference Rescheduling via Progressive KV Cache Migration**|Yu Zhao et.al.|[2612.31839v1](http://arxiv.org/abs/2612.31839v1)|null|
+|**2026-12-19**|**Lower Bounds on Layerwise Calibration Error in Post-Training Neural-Network Weight Quantization**|Rayan Saab et.al.|[2612.31837v1](http://arxiv.org/abs/2612.31837v1)|null|
+|**2026-12-19**|**Higher-order aggregation of spatial medians for high-dimensional location testing**|Ping Zhao et.al.|[2612.31827v1](http://arxiv.org/abs/2612.31827v1)|null|
+|**2026-12-19**|**4DSplatTracker: Self-Supervised Image-Conditioned 4D Gaussian Splatting for Behavioral Tracking of Freely Moving Animals**|Kyung Chul Lee et.al.|[2612.31825v1](http://arxiv.org/abs/2612.31825v1)|null|
+|**2026-12-19**|**Where Did the Particles Come From? Hydrodynamic Controls on Particle-Source Attribution in Long Island Sound**|Leyun Feng et.al.|[2612.31816v1](http://arxiv.org/abs/2612.31816v1)|null|
+|**2026-12-19**|**Spectral-View Multiscale Fusion for Open-Set ECG Classification Using Only Known Classes**|Dongchen Wu et.al.|[2612.31807v1](http://arxiv.org/abs/2612.31807v1)|null|
+|**2026-12-19**|**FlowGMAE: Physics-Constrained Virtual Sensing for Anomaly Detection Beyond Sensor Coverage**|Delaram Pirhayatifard et.al.|[2612.31805v1](http://arxiv.org/abs/2612.31805v1)|null|
+|**2026-12-19**|**Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization**|Saket Tiwari et.al.|[2612.31800v1](http://arxiv.org/abs/2612.31800v1)|null|
+|**2026-12-19**|**TenParse: Learning-Guided Structure Search for Tree Tensor Networks**|Zakaria Baba et.al.|[2612.31788v1](http://arxiv.org/abs/2612.31788v1)|null|
+|**2026-12-19**|**Emergence of ultrashort nanoscale spin-wave fronts in antiferromagnets**|P. K. Kim et.al.|[2612.31787v1](http://arxiv.org/abs/2612.31787v1)|null|
+|**2026-12-19**|**OMEN: An Order-Modular Approach to Meta-Learned Bayesian Causal Discovery**|Shrenik Zinage et.al.|[2612.31767v1](http://arxiv.org/abs/2612.31767v1)|null|
+|**2026-12-18**|**Structure-Preserving Network Anonymization Against Re-Identification Attacks**|Chenfeng Wu et.al.|[2612.31766v1](http://arxiv.org/abs/2612.31766v1)|null|
+|**2026-12-18**|**Persistence-based early-warning indicators underestimate subpolar North Atlantic stability**|Peng Gu et.al.|[2612.31765v1](http://arxiv.org/abs/2612.31765v1)|null|
+|**2026-12-18**|**What Persists Across Directions? Shared Temporal Modeling for Event-Based Tiny Object Detection**|Wuzhou Quan et.al.|[2612.31763v1](http://arxiv.org/abs/2612.31763v1)|null|
+|**2026-12-18**|**\textit{In silico} synthesis of microgels in spherical confinement: gelation kinetics and structure**|Subhadip Biswas et.al.|[2612.31762v1](http://arxiv.org/abs/2612.31762v1)|null|
+|**2026-12-18**|**The Galactic Fossil Record of Neutron Star Mergers: Mapping $r$-process Enrichment from Stars to Planetary Systems**|Krystal Ruiz-Rocha et.al.|[2612.31760v1](http://arxiv.org/abs/2612.31760v1)|null|
+|**2026-12-18**|**Tabular TD Descends the Absolute Bellman Error**|Arsalan Sharifnassab et.al.|[2612.31756v1](http://arxiv.org/abs/2612.31756v1)|null|
+|**2026-12-18**|**Characterizing Label-Connected Directed Graphs**|Nils Morawietz et.al.|[2612.31750v1](http://arxiv.org/abs/2612.31750v1)|null|
+|**2026-12-18**|**AI-Enabled BMS Architecture with Security-by-Design and Systematic TARA per ISO/SAE 21434**|Constantin-Laurentiu Paraschiv et.al.|[2612.31744v1](http://arxiv.org/abs/2612.31744v1)|null|
+|**2026-12-18**|**DENFIS-Informed Reanalysis-Based Wind Speed Forecasting for MPPT Control**|Floyd L. Mabiala et.al.|[2612.31739v1](http://arxiv.org/abs/2612.31739v1)|null|
+|**2026-12-18**|**Canonical Observation Pretraining for Visuomotor Control**|Yuen-Hei Yeung et.al.|[2612.31736v1](http://arxiv.org/abs/2612.31736v1)|null|
+|**2026-12-18**|**Observationally Inferred Velocity-Dependent J-Factors of the Milky Way Halo for Dark Matter Indirect Detection**|Sutirtha Mukherjee et.al.|[2612.31732v1](http://arxiv.org/abs/2612.31732v1)|null|
+|**2026-12-18**|**Rosetta: Natural Language Readout of Vision Specialists**|Zirui Zhang et.al.|[2612.31730v1](http://arxiv.org/abs/2612.31730v1)|null|
+|**2026-12-18**|**Enhanced-Dynamic Evolving Neuro-Fuzzy Inference System (E-DENFIS) With Self-Adaptive Threshold for MPPT Control System**|Floyd L. Mabiala et.al.|[2612.31728v1](http://arxiv.org/abs/2612.31728v1)|null|
+|**2026-12-18**|**A consolidation-based heuristic for the Scheduled Service Hub Network Design Problem**|Krissada Tundulyasaree et.al.|[2612.31713v1](http://arxiv.org/abs/2612.31713v1)|null|
+|**2026-12-18**|**JCM-NN: Online Training of a Neural Network Convection Emulator Through the Dynamics and Physics of a Differentiable General Circulation Model**|Yilun Han et.al.|[2612.31711v1](http://arxiv.org/abs/2612.31711v1)|null|
+|**2026-12-18**|**Bayesian inference of multifrequency dust polarisation maps with scattering transform statistics**|Sébastien Pierre et.al.|[2612.31707v1](http://arxiv.org/abs/2612.31707v1)|null|
+|**2026-12-18**|**Calibration-Preserving Source-Free Detector Adaptation for Detection and Tracking in Low-SNR Video**|Suzanne Stathatos et.al.|[2612.31701v1](http://arxiv.org/abs/2612.31701v1)|null|
+|**2026-12-18**|**Two-body dissociation of {CO$_2$}$^{2+}$ via Auger-electron--Ion--Ion coincidence Experiment**|Vishnu P et.al.|[2612.31694v1](http://arxiv.org/abs/2612.31694v1)|null|
+|**2026-12-18**|**FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes**|Sai Krishna Ghanta et.al.|[2612.31692v1](http://arxiv.org/abs/2612.31692v1)|null|
+|**2026-12-18**|**Making Sense of Soft Tokens: Brain Captioning with Causally Testable Semantic Channels**|Zixiang Yin et.al.|[2612.31691v1](http://arxiv.org/abs/2612.31691v1)|null|
+|**2026-12-18**|**Spatiotemporal cultural scenes indicators for the United States from Google Places data**|Gustavo H. Santos et.al.|[2612.31687v1](http://arxiv.org/abs/2612.31687v1)|null|
+|**2026-12-18**|**Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks**|Alireza Mohammadi et.al.|[2612.31686v1](http://arxiv.org/abs/2612.31686v1)|null|
+|**2026-12-18**|**Average solar active region: II. Extrapolated magnetic field and response of the atmosphere**|M. Švanda et.al.|[2612.31684v1](http://arxiv.org/abs/2612.31684v1)|null|
+|**2026-12-18**|**Holonomy crossings and symplectic area in classical SU(3) Yang-Mills dynamics**|Danail Brezov et.al.|[2612.31675v1](http://arxiv.org/abs/2612.31675v1)|null|
+|**2026-12-18**|**Learning Action-Conditioned World Model through Point Trajectory Forecasting**|Yuanbin Man et.al.|[2612.31674v1](http://arxiv.org/abs/2612.31674v1)|null|
+|**2026-12-18**|**Tracing Compositional Instability: Temporal Dynamics of Attribute-Object Correspondence in Diffusion Transformers**|Ada Gorgun et.al.|[2612.31664v1](http://arxiv.org/abs/2612.31664v1)|null|
+|**2026-12-18**|**Can LLMs Translate What Words Don't Say? A Difficulty-Stratified Evaluation of Bangla Idiom Translation**|Shuchismita Anwar et.al.|[2612.31653v1](http://arxiv.org/abs/2612.31653v1)|null|
+|**2026-12-18**|**Spatial curvature, charge, and thermodynamics in McVittie spacetimes**|T. Gökalp Elaçmaz et.al.|[2612.31650v1](http://arxiv.org/abs/2612.31650v1)|null|
+|**2026-12-18**|**Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning**|M. Okan Araz et.al.|[2612.31641v1](http://arxiv.org/abs/2612.31641v1)|null|
+|**2026-12-18**|**edgeofpy: a Python toolbox for measuring the distance to criticality in brain dynamics**|Jordan O'Byrne et.al.|[2612.31634v1](http://arxiv.org/abs/2612.31634v1)|null|
+|**2026-12-18**|**Ultrasound-driven Mechanical Transmission for Machines and Robots**|Zhiyuan Zhang et.al.|[2612.31633v1](http://arxiv.org/abs/2612.31633v1)|null|
+|**2026-12-18**|**Counting in Dynamic Networks via Load Balancing**|Petra Berenbrink et.al.|[2612.31622v1](http://arxiv.org/abs/2612.31622v1)|null|
+|**2026-12-18**|**Prethermal Floquet dynamics of Ising magnets with drift-corrected tensor networks**|Augustine Kshetrimayum et.al.|[2612.31620v1](http://arxiv.org/abs/2612.31620v1)|null|
+|**2026-12-18**|**Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones**|ZeMing Gong et.al.|[2612.31618v1](http://arxiv.org/abs/2612.31618v1)|null|
+|**2026-12-18**|**Spatiotemporal Reconstruction of Transient Temperature Fields during Nanosecond Laser-Induced Damage in KDP Crystals Using Sparse Temporal Data**|Hao Yang et.al.|[2612.31616v1](http://arxiv.org/abs/2612.31616v1)|null|
+|**2026-12-18**|**Two-Matrix Transformation: Post-Training Quantization for Dual-Valued Networks**|Vasiliy Alekseev et.al.|[2612.31600v1](http://arxiv.org/abs/2612.31600v1)|null|
+|**2026-12-18**|**ParaGen-Bench: A Benchmark for Neural Network Parameter Generation**|Chenjia Li et.al.|[2612.31592v1](http://arxiv.org/abs/2612.31592v1)|null|
+|**2026-12-18**|**Evidential- and Particle-Based Drivable Dynamic Occupancy Grid**|Víctor Jiménez-Bermejo et.al.|[2612.31585v1](http://arxiv.org/abs/2612.31585v1)|null|
+|**2026-12-18**|**A Foundation Model for Time-Harmonic Electromagnetic Behavior**|Christopher M. Bryant et.al.|[2612.31575v1](http://arxiv.org/abs/2612.31575v1)|null|
+|**2026-12-18**|**Tracing Temporal Profiles of Self-Regulated Learning in AI-Scaffolded Multi-Source Writing**|Onur Ramazan et.al.|[2612.31569v1](http://arxiv.org/abs/2612.31569v1)|null|
+|**2026-12-18**|**Interface dynamics in the three-dimensional quantum Ising model**|Aldo Coraggio et.al.|[2612.31556v1](http://arxiv.org/abs/2612.31556v1)|null|
+|**2026-12-18**|**Interpretable Multimodal Depression Screening on Cam-CAN via fMRI Connectivity Graph Neural Networks and Clinical Measures**|Ruiheng Yu et.al.|[2612.31555v1](http://arxiv.org/abs/2612.31555v1)|null|
+|**2026-12-18**|**Two-Photon Rovibrational Absorption Spectroscopy in Water Vapor**|Arthémise Altman et.al.|[2612.31551v1](http://arxiv.org/abs/2612.31551v1)|null|
+|**2026-12-18**|**Nancy Grace Roman Space Telescope: A First Look at the Number Density of Little Red Dots at $z\approx 2.2$ and 1.6**|Bangzheng Sun et.al.|[2612.31550v1](http://arxiv.org/abs/2612.31550v1)|null|
+|**2026-12-18**|**MESCO: Learning to Solve Large-Scale TSP with Self-Supervision via MCTS Ensembles**|Jacob Buckelew et.al.|[2612.31542v1](http://arxiv.org/abs/2612.31542v1)|null|
+|**2026-12-18**|**Image-Dependent Calibration Maps for Compound Segmentation Losses**|Laurin Lux et.al.|[2612.31541v1](http://arxiv.org/abs/2612.31541v1)|null|
+|**2026-12-18**|**DeepGrasp: An All-in-One Deep Learning Reconstruction Framework for Highly Accelerated Time-Resolved 4D Radial MRI**|Haoyang Pei et.al.|[2612.31532v1](http://arxiv.org/abs/2612.31532v1)|null|
+|**2026-12-18**|**What goals are ahead? Kerl: Kernel Mean Embedding to scale RL**|Franki Nguimatsia Tiofack et.al.|[2612.31531v1](http://arxiv.org/abs/2612.31531v1)|null|
+|**2026-12-18**|**StateFlow: Modeling Out-of-Sight State Evolution of Video World Model**|Sihui Ji et.al.|[2612.31529v1](http://arxiv.org/abs/2612.31529v1)|null|
+|**2026-12-18**|**Design of adaptive excitation guided by learned forecast uncertainty**|Runze Liu et.al.|[2612.31526v1](http://arxiv.org/abs/2612.31526v1)|null|
+|**2026-12-18**|**Inverse design of optical neural networks with gate-based quantum computers**|Nikita Azevedo et.al.|[2612.31518v1](http://arxiv.org/abs/2612.31518v1)|null|
+|**2026-12-18**|**Entangling telecom quantum-dot photons on a silicon chip in a deployed network**|Jonas C. J. Zatsch et.al.|[2612.31508v1](http://arxiv.org/abs/2612.31508v1)|null|
+|**2026-12-18**|**Discovery of a compact 12,000 solar mass perturber in a quasar lens**|GRAVITY+ collaboration et.al.|[2612.31505v1](http://arxiv.org/abs/2612.31505v1)|null|
+|**2026-12-18**|**Reconfigurable four-photon entanglement from a telecom C-band quantum dot**|Nico Hauser et.al.|[2612.31499v1](http://arxiv.org/abs/2612.31499v1)|null|
+|**2026-12-18**|**Scientifically Informed Generative AI (SIG-AI): Embedding Latent Physics in an Autoencoder for Allen-Cahn Phase Fields**|Emil Hovad et.al.|[2612.31495v1](http://arxiv.org/abs/2612.31495v1)|null|
+|**2026-12-18**|**Symmetry Aware Neural Quantum States for the SU(2) Minimal BMN**|Giuseppe Carleo et.al.|[2612.31492v1](http://arxiv.org/abs/2612.31492v1)|null|
+|**2026-12-18**|**Manifest horizon-infinity duality in the extremal Reissner-Nordström spacetime**|Sagnik Saha et.al.|[2612.31487v1](http://arxiv.org/abs/2612.31487v1)|null|
+|**2026-12-18**|**XRISM reveals line-of-sight sloshing of the intracluster medium around the cool core at rest in the Ophiuchus galaxy cluster**|Yutaka Fujita et.al.|[2612.31484v1](http://arxiv.org/abs/2612.31484v1)|null|
+|**2026-12-18**|**Constant Distortion for Ordinal Minimum Spanning Trees**|Mohammad Hajiaghayi et.al.|[2612.31472v1](http://arxiv.org/abs/2612.31472v1)|null|
+|**2026-12-18**|**Reconstruction of scattering amplitudes with generative models**|Glòria Montaña et.al.|[2612.31471v1](http://arxiv.org/abs/2612.31471v1)|null|
+|**2026-12-18**|**Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)**|Arunselvan Ramaswamy et.al.|[2612.31470v1](http://arxiv.org/abs/2612.31470v1)|null|
+|**2026-12-19**|**AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies**|Yafei Zhang et.al.|[2612.31402v1](http://arxiv.org/abs/2612.31402v1)|null|
+|**2026-12-18**|**Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges**|Shengqiong Wu et.al.|[2612.31362v1](http://arxiv.org/abs/2612.31362v1)|null|
+|**2026-12-18**|**4-round (resp. 5-round) Luby-Rackoff Construction is--indeed--a qPRP (resp. qSPRP)**|Ritam Bhaumik et.al.|[2612.31358v1](http://arxiv.org/abs/2612.31358v1)|null|
+|**2026-12-18**|**Effective Field Theory of Global Axion Strings I. Derivation of the Worldsheet Action**|Heejoo Kim et.al.|[2612.31357v1](http://arxiv.org/abs/2612.31357v1)|null|
+|**2026-12-18**|**Flexible quantum error correction in silicon**| IBM Silicon Spin Qubit Team et.al.|[2612.31343v1](http://arxiv.org/abs/2612.31343v1)|null|
+|**2026-12-18**|**Tariff Propagation and Strategic Trade Policy in Multimarket Networks**|Alba Ochoa et.al.|[2612.31339v1](http://arxiv.org/abs/2612.31339v1)|null|
+|**2026-12-18**|**Design Debt in Neural Retrieval: Encoders Should Read Like BM25**|Pierre Erbacher et.al.|[2612.31336v1](http://arxiv.org/abs/2612.31336v1)|null|
+|**2026-12-18**|**FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones**|Barbora Barancikova et.al.|[2612.31333v1](http://arxiv.org/abs/2612.31333v1)|null|
+|**2026-12-18**|**Searching for Ultralight Dark Matter with Pulsar Timing Correlations as a Smoking Gun**|Yonghao Liu et.al.|[2612.31329v1](http://arxiv.org/abs/2612.31329v1)|null|
 |**2026-12-14**|**Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs**|Wenxuan Hu et.al.|[2612.22954v1](http://arxiv.org/abs/2612.22954v1)|null|
 |**2026-12-14**|**Just-in-Time Worlds: An Agentic World Model That Grows Where You Go**|Canyu Zhao et.al.|[2612.22951v1](http://arxiv.org/abs/2612.22951v1)|null|
 |**2026-12-14**|**Non-Hermitian Percolation**|Jun Wei Tan et.al.|[2612.22950v1](http://arxiv.org/abs/2612.22950v1)|null|
@@ -4050,5 +4150,5 @@
 |**2023-06-13**|**Spatio-Temporal Joint Graph Convolutional Networks for Traffic Forecasting**|Chuanpan Zheng et.al.|[2111.13684v3](http://arxiv.org/abs/2111.13684v3)|null|
 |**2023-08-20**|**DeepTransport: Learning Spatial-Temporal Dependency for Traffic Condition Forecasting**|Xingyi Cheng et.al.|[1709.09585v4](http://arxiv.org/abs/1709.09585v4)|**[link](https://github.com/PaddlePaddle/Paddle)**|
 
-<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261222>back to top</a>)</p>
 
